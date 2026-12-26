@@ -2,6 +2,7 @@
 
 Welcome to the **MILK** repository. This project separates the **3D rendering engine** from your **token data**, allowing you to update 3D assets and prepare 1:1 re-mints without rebuilding or re-encrypting the core viewer.
 
+> **Holder Access Required:** Must verify ownership of a collector's edition NFT before you can access `command-interface`.
 ---
 
 ## How It Works (The Simple Version)
